@@ -3,121 +3,140 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Group 21 Intramurals | McMaster DBAC Edition</title>
+    <title>Campus Play | McMaster DBAC</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Inter', sans-serif; background-color: #0a0a0a; color: #f5f5f5; }
-        .mcmaster-maroon { color: #7A003C; }
-        .bg-mcmaster { background-color: #7A003C; }
-        .glass-card { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
-        .premium-glow { box-shadow: 0 0 15px rgba(122, 0, 60, 0.4); }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0d0208; color: #ffffff; }
+        .mac-maroon { color: #7A003C; }
+        .bg-mac-maroon { background-color: #7A003C; }
+        .border-mac { border-color: #7A003C; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.08); }
+        .priority-glow { box-shadow: 0 0 20px rgba(122, 0, 60, 0.3); }
+        @keyframes subtle-pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 0.7; } }
+        .animate-subtle { animation: subtle-pulse 4s infinite; }
     </style>
 </head>
-<body class="antialiased">
+<body class="overflow-x-hidden">
 
-    <nav class="sticky top-0 z-50 glass-card px-8 py-4 flex justify-between items-center">
-        <div class="flex items-center gap-3">
-            <div class="w-10 h-10 bg-mcmaster rounded-xl flex items-center justify-center font-bold text-white shadow-lg">G21</div>
-            <span class="text-xl font-extrabold tracking-tight">MAC-RECREATION</span>
-        </div>
-        <div class="hidden md:flex gap-8 text-sm font-semibold uppercase tracking-widest text-gray-400">
-            <a href="#" class="hover:text-white transition">Drop-Ins</a>
-            <a href="#" class="hover:text-white transition">Leagues</a>
-            <a href="#" class="text-white border-b-2 border-mcmaster">Squad Finder</a>
-        </div>
-        <div class="flex items-center gap-4">
-            <button class="text-xs font-mono text-gray-500 border border-gray-800 px-3 py-1 rounded">SSO: MAC_ID_ACTIVE</button>
+    <div class="fixed top-0 left-0 w-full h-full -z-10">
+        <div class="absolute top-[-20%] right-[-10%] w-[50%] h-[50%] bg-[#7A003C]/10 rounded-full blur-[120px] animate-subtle"></div>
+    </div>
+
+    <nav class="sticky top-0 z-50 px-8 py-5 glass border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-mac-maroon rounded-xl flex items-center justify-center font-black text-white shadow-lg shadow-maroon-900/50">CP</div>
+                <span class="text-2xl font-extrabold tracking-tighter">CAMPUS PLAY</span>
+            </div>
+            <div class="hidden md:flex gap-10 text-xs font-bold uppercase tracking-[0.2em] text-gray-400">
+                <a href="#" class="hover:text-white transition">Squad Finder</a>
+                <a href="#" class="hover:text-white transition">DBAC Schedule</a>
+                <a href="#" class="text-white border-b-2 border-mac-maroon pb-1">My Player Hub</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="text-[10px] text-gray-500 font-mono hidden lg:block">SSO_AUTH: MAC_ID_VERIFIED</span>
+                <div class="w-10 h-10 rounded-full border-2 border-mac-maroon p-0.5">
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=George" class="rounded-full bg-gray-800" alt="Avatar">
+                </div>
+            </div>
         </div>
     </nav>
 
-    <header class="relative py-24 px-8 overflow-hidden text-center">
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-mcmaster/20 via-transparent to-transparent -z-10"></div>
-        <h1 class="text-5xl md:text-7xl font-black mb-6 tracking-tighter">FIND YOUR <span class="mcmaster-maroon">SQUAD.</span></h1>
-        <p class="text-gray-400 text-lg max-w-2xl mx-auto mb-10">
-            Specifically designed for the 5,700+ McMaster students looking for better ways to coordinate drop-ins and intramurals at DBAC.
+    <header class="max-w-7xl mx-auto px-8 py-24 flex flex-col items-center text-center">
+        <span class="px-4 py-1 rounded-full bg-mac-maroon/20 text-mac-maroon text-[10px] font-black tracking-widest uppercase mb-6 border border-mac-maroon/30">Official G21 Platform</span>
+        <h1 class="text-6xl md:text-8xl font-black mb-6 tracking-tight leading-none">PLAY WITHOUT <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-[#7A003C] to-[#bc005c]">THE AWKWARD.</span></h1>
+        <p class="text-gray-400 text-lg max-w-2xl mb-12 font-medium">
+            Connect with like-minded students, form squads before events, and skip the lines at DBAC. No ads, just competition.
         </p>
-        <div class="flex flex-wrap justify-center gap-4">
-            <button class="bg-mcmaster hover:bg-[#920048] text-white px-10 py-4 rounded-2xl font-bold transition-all transform hover:scale-105 shadow-xl">Join Next Session</button>
-            <button class="glass-card px-10 py-4 rounded-2xl font-bold hover:bg-white/10 transition">View DBAC Schedule</button>
+        <div class="flex flex-wrap justify-center gap-6">
+            <button class="bg-mac-maroon hover:bg-[#920048] text-white px-10 py-5 rounded-2xl font-bold transition-all transform hover:-translate-y-1 shadow-2xl priority-glow">Join a Drop-In Squad</button>
+            <button class="glass px-10 py-5 rounded-2xl font-bold hover:bg-white/5 transition-all">View Intramural Leagues</button>
         </div>
     </header>
 
-    <section class="max-w-7xl mx-auto px-8 py-20 grid md:grid-cols-3 gap-8">
-        <div class="glass-card p-8 rounded-3xl">
-            <div class="w-12 h-12 bg-mcmaster/20 rounded-full flex items-center justify-center text-2xl mb-6">🤝</div>
-            <h3 class="text-xl font-bold mb-3 text-white">No More Awkwardness</h3>
-            <p class="text-gray-400 text-sm leading-relaxed">
-                Form groups before the event starts. Connect with like-minded students with similar interests to ensure team cohesion before hitting the court.
-            </p>
+    <section class="max-w-7xl mx-auto px-8 py-16 grid lg:grid-cols-3 gap-8">
+        
+        <div class="glass p-8 rounded-[2.5rem] relative group hover:border-mac-maroon/50 transition-all">
+            <div class="w-14 h-14 bg-mac-maroon/10 rounded-2xl flex items-center justify-center text-3xl mb-8 border border-mac-maroon/20">🤝</div>
+            <h3 class="text-xl font-bold mb-4">Squad Pre-Formation</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Stop showing up solo to drop-ins. Our algorithm matches you with teammates based on skill level and "cohesion" before you even arrive at the gym.</p>
         </div>
 
-        <div class="glass-card p-8 rounded-3xl border-mcmaster/50 premium-glow relative overflow-hidden">
-            <div class="absolute top-0 right-0 bg-mcmaster text-[10px] font-black px-4 py-1 rounded-bl-xl uppercase">Subscription Revenue</div>
-            <div class="w-12 h-12 bg-mcmaster/20 rounded-full flex items-center justify-center text-2xl mb-6">⚡</div>
-            <h3 class="text-xl font-bold mb-3 text-white">Priority Access</h3>
-            <p class="text-gray-400 text-sm leading-relaxed">
-                Tired of waiting? Our Premium Package grants priority queue access for high-demand drop-in sessions at DBAC.
-            </p>
+        <div class="glass p-8 rounded-[2.5rem] border-mac-maroon/40 priority-glow relative">
+            <span class="absolute top-6 right-8 text-[10px] font-black text-mac-maroon tracking-widest uppercase">Premium Feature</span>
+            <div class="w-14 h-14 bg-mac-maroon/20 rounded-2xl flex items-center justify-center text-3xl mb-8 border border-mac-maroon/40">⚡</div>
+            <h3 class="text-xl font-bold mb-4">Priority Queue Access</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">High demand for Badminton or Basketball? Subscribers get priority entry to drop-in cues, ensuring you spend more time on the court and less on the sidelines.</p>
         </div>
 
-        <div class="glass-card p-8 rounded-3xl">
-            <div class="w-12 h-12 bg-mcmaster/20 rounded-full flex items-center justify-center text-2xl mb-6">🛡️</div>
-            <h3 class="text-xl font-bold mb-3 text-white">Full Admin Control</h3>
-            <p class="text-gray-400 text-sm leading-relaxed">
-                Direct integration with University SSO. Administrators maintain 100% control over rosters and anti-cheat guidelines to keep participation fair.
-            </p>
+        <div class="glass p-8 rounded-[2.5rem]">
+            <div class="w-14 h-14 bg-white/5 rounded-2xl flex items-center justify-center text-3xl mb-8">🛡️</div>
+            <h3 class="text-xl font-bold mb-4">Zero-Cheat Integrity</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Direct SSO integration ensures only verified students can play. Administrators keep total control over rosters, blocking duplicate accounts and participation fraud.</p>
         </div>
     </section>
 
-    <section class="max-w-5xl mx-auto px-8 py-16">
-        <div class="flex justify-between items-end mb-8">
+    <section class="max-w-7xl mx-auto px-8 py-20">
+        <div class="flex flex-col md:flex-row justify-between items-center mb-12 gap-6 text-center md:text-left">
             <div>
-                <h2 class="text-3xl font-bold">Upcoming at DBAC</h2>
-                <p class="text-gray-500 text-sm">Real-time availability based on student interest.</p>
+                <h2 class="text-3xl font-black mb-2 uppercase tracking-tighter">Live DBAC Arena</h2>
+                <p class="text-gray-500 text-sm font-mono uppercase">Target Market: McMaster Students (SAM: 5,700)</p>
             </div>
-            <div class="text-right">
-                <span class="text-xs font-mono text-mcmaster font-bold">MARKET: MCM_SAM_021</span>
+            <div class="glass px-6 py-3 rounded-full flex items-center gap-4">
+                <div class="flex -space-x-3">
+                    <div class="w-8 h-8 rounded-full bg-blue-500 border-2 border-black"></div>
+                    <div class="w-8 h-8 rounded-full bg-purple-500 border-2 border-black"></div>
+                    <div class="w-8 h-8 rounded-full bg-mac-maroon border-2 border-black"></div>
+                </div>
+                <span class="text-xs font-bold text-gray-300">142 Players Currently Active</span>
             </div>
         </div>
 
-        <div class="space-y-4">
-            <div class="glass-card p-6 rounded-2xl flex justify-between items-center group hover:border-mcmaster/40 transition">
-                <div class="flex gap-6 items-center">
-                    <div class="text-3xl">🏀</div>
+        <div class="grid gap-4">
+            <div class="glass p-6 rounded-3xl flex flex-wrap justify-between items-center hover:bg-white/5 transition-all border-l-4 border-mac-maroon">
+                <div class="flex items-center gap-6">
+                    <span class="text-4xl">🏀</span>
                     <div>
-                        <h4 class="font-bold text-lg text-white">Open Gym Basketball</h4>
-                        <p class="text-xs text-gray-500 italic">"Avoiding awkward situations since 2026"</p>
+                        <h4 class="font-bold text-lg">Drop-In Basketball</h4>
+                        <p class="text-xs text-gray-500 uppercase tracking-widest">Main Gym • Session B</p>
                     </div>
                 </div>
-                <div class="flex items-center gap-6">
-                    <div class="text-right">
-                        <div class="text-xs font-bold text-green-500">85% Match</div>
-                        <div class="text-[10px] text-gray-500 uppercase">Cohesion Rating</div>
+                <div class="flex items-center gap-8">
+                    <div class="hidden sm:block">
+                        <div class="text-[10px] text-gray-500 font-bold uppercase mb-1">Squad Match</div>
+                        <div class="h-1.5 w-32 bg-white/10 rounded-full overflow-hidden">
+                            <div class="h-full bg-mac-maroon w-[88%]"></div>
+                        </div>
                     </div>
-                    <button class="bg-white/5 hover:bg-mcmaster px-4 py-2 rounded-lg text-xs font-bold transition">Join Squad</button>
+                    <button class="bg-white text-black px-6 py-3 rounded-xl font-bold text-xs hover:bg-mac-maroon hover:text-white transition-all uppercase tracking-widest">Join Squad</button>
                 </div>
             </div>
 
-            <div class="glass-card p-6 rounded-2xl flex justify-between items-center opacity-70">
-                <div class="flex gap-6 items-center">
-                    <div class="text-3xl">🏸</div>
+            <div class="glass p-6 rounded-3xl flex flex-wrap justify-between items-center opacity-60">
+                <div class="flex items-center gap-6">
+                    <span class="text-4xl">🏸</span>
                     <div>
-                        <h4 class="font-bold text-lg text-white">Drop-in Badminton</h4>
-                        <p class="text-xs text-gray-500">Waitlist: 12 Students • Priority Queue Active</p>
+                        <h4 class="font-bold text-lg">Badminton (Intermediate)</h4>
+                        <p class="text-xs text-gray-500 uppercase tracking-widest">Waitlisted • Priority Enabled</p>
                     </div>
                 </div>
-                <button class="border border-white/10 px-4 py-2 rounded-lg text-xs font-bold">Enter Queue</button>
+                <button class="border border-white/20 px-6 py-3 rounded-xl font-bold text-xs uppercase tracking-widest">Join Queue</button>
             </div>
         </div>
     </section>
 
-    <footer class="py-20 px-8 border-t border-white/5 text-center">
-        <p class="text-xs text-gray-600 uppercase tracking-widest mb-4">Official Product of Group 21 • Innovate 2X03</p>
-        <div class="flex justify-center gap-8 text-[10px] font-bold text-gray-500 uppercase">
-            <span>Licensing: Active (McMaster)</span>
-            <span>Support: live_chat_dbac</span>
-            <span>Compliance: FERPA/SSO SECURE</span>
+    <footer class="py-20 px-8 border-t border-white/5 bg-black/40">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="text-center md:text-left">
+                <h4 class="font-black text-xl mb-2">CAMPUS PLAY</h4>
+                <p class="text-xs text-gray-500 uppercase tracking-widest">Designed by G21 (Group 21) • Innovate 2X03 McMaster</p>
+            </div>
+            <div class="flex justify-center md:justify-end gap-6 text-[10px] font-bold text-gray-600 uppercase">
+                <span>Licensing Model: B2B</span>
+                <span>Revenue: Hybrid</span>
+                <span>Privacy: FERPA Secure</span>
+            </div>
         </div>
     </footer>
 
